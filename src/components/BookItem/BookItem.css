@@ -1,0 +1,31 @@
+/* src/components/BookItem/BookItem.css */
+.book-item-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: left;
+  padding: 0.8rem 1rem;
+  background-color: #faf9f6;
+  border: 1px solid #e2ddd2;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.book-item-button:hover {
+  background-color: #f0ecf8;
+  border-color: #3b2f63;
+}
+
+.book-item-button.selected {
+  background-color: #e9e2f7;
+  border-color: #3b2f63;
+}
+
+.book-item-year {
+  font-size: 0.9rem;
+  color: #555;
+  white-space: nowrap;
+}
